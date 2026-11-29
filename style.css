@@ -57,3 +57,19 @@
 .dam-materials-grid small{font-size:.75rem;color:#d7e8d4;line-height:1.4}
 .dam-material-emoji{font-size:1.45rem;line-height:1.3}
 @media(max-width:800px){#habilidades .dam-intro{grid-template-columns:1fr}}
+
+/* Equipo DAM LEMON: presentación 2026 */
+#equipo .team-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#equipo .person{border-radius:18px;box-shadow:0 12px 30px rgba(18,43,33,.07);transition:transform .2s ease,box-shadow .2s ease}
+#equipo .person:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(18,43,33,.14)}
+#equipo .portrait{height:330px;overflow:hidden;background:#e7e9df}
+#equipo .portrait img{width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}
+#equipo .portrait>span{background:var(--lime);color:var(--dark);border-radius:999px;padding:3px 10px;top:15px;left:15px}
+#equipo .person-copy{padding:23px}
+#equipo .person-sport{font-size:12px;color:#557837}
+#equipo .person-bio{font-size:14px;line-height:1.8;color:#4c6054}
+#equipo .team-message{margin-top:28px;padding:25px 29px;border-radius:16px;background:#e9efdc;border:1px solid #d6e4c7}
+#equipo .team-message strong{font-size:19px}
+#equipo .team-message p{max-width:850px;margin:7px 0 0;color:#4b6352}
+@media(max-width:850px){#equipo .team-grid{grid-template-columns:1fr;max-width:570px;margin-inline:auto}#equipo .portrait{height:390px}}
+@media(max-width:480px){#equipo .portrait{height:310px}#equipo .person-copy{padding:20px}}
